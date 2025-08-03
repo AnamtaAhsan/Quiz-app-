@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Quiz with Timer</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="quiz-card">
+    <h2 class="quiz-title">🧠 Smart Quiz</h2>
+    
+    <div class="timer">
+      ⏳ Time Left: <span id="DMIN">00</span>:<span id="DSEC">00</span>:<span id="DMS">00</span>
+    </div>
+
+    <div class="question-box">
+      <h3 id="question">Loading question...</h3>
+    </div>
+
+    <div class="options">
+      <button class="option-btn">Option A</button>
+      <button class="option-btn">Option B</button>
+      <button class="option-btn">Option C</button>
+      <button class="option-btn">Option D</button>
+    </div>
+
+    <button id="nextBtn" class="next-btn">Next</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
